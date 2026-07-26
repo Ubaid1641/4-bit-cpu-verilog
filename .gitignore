@@ -1,5 +1,39 @@
-# Simulation and build artifacts
-*.vcd
+# ===== Build / simulation artifacts =====
+# Centralized build output directory
+build/
+
+# Icarus Verilog compiled binaries (anywhere in the tree)
+**/build/*
+*.vvp
 *_tb
+*_sim
+alu_sum
+cpu
+new_cpu
+cu
+inst_mem
+ram
+ram_done
+stack
+register_file
+reg_sim
+4bit_fa_sim
+half_adder_sim
+full_adder_sim
+atlas_check
+
+# Value-change dump waveforms
+*.vcd
+*.fst
+*.ghw
+
+# ===== Editor / OS junk =====
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# ===== Object files / misc compiler output =====
 *.o
 *.out
